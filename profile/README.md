@@ -124,22 +124,6 @@ Annual plans save ≈ 16 %. Extra credit packs (`10K → 500K`) are one-time top
 
 ---
 
-## Architecture
-
-```
-┌──────────────────────────┐                  ┌──────────────────────────────┐
-│  Your app / mobile SDK   │  HTTPS + Bearer  │  panel.legichain.com         │
-│  iOS · Android · Web     │ ───────────────► │  FastAPI + asyncpg + Redis   │
-│  Flutter · RN · Server   │                  │  OpenSearch · MinIO/S3       │
-└──────────────────────────┘                  │  ARQ worker pool             │
-                                              │  Stripe Checkout + Webhooks  │
-                                              └──────────────────────────────┘
-```
-
-The platform monorepo lives in [`legichain/legichain`](https://github.com/legichain/legichain) — Python 3.12 + FastAPI 0.115, SQLAlchemy 2.0 async, OpenSearch 2.18 for matching, MinIO / BYOC S3 for KYC blobs, ARQ for the worker pool, WeasyPrint for PDFs, PaddleOCR PP-OCRv5 for document extraction, MediaPipe + onnxruntime for liveness + face quality, asn1crypto + cryptography for the eMRTD trust chain.
-
----
-
 ## Get in touch
 
 - **Sales / Enterprise:** [legichain.com/contact](https://legichain.com/contact)
